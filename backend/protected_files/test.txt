@@ -1,0 +1,2 @@
+FileGuard X security testing.
+This is my first protected file.
