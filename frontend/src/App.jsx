@@ -38,8 +38,7 @@ import {
   ResponsiveContainer,
 } from "recharts";
 
-const API_URL = "http://127.0.0.1:8000";
-
+const API_URL = "https://fileguard-x.onrender.com";
 const navigation = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
   { id: "endpoints", label: "Endpoints", icon: Monitor },
